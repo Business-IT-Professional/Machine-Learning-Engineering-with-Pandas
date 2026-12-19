@@ -1,0 +1,10 @@
+list_2 = [34,45,55,43,23,67,
+        23,233, 45, 45]
+temp_di = {}
+for values_1 in list_2:
+    temp_di.setdefault(values_1, 0)
+    temp_di[values_1] = temp_di[values_1] + 1
+highest_value = max(temp_di.values())
+for values_1, tally in temp_di.items():
+    if tally == highest_value:
+        print(f"The mode of the list is {values_1}")
