@@ -6,11 +6,64 @@
 #     print(age)
 # age_calculation(2001, 11, 6)
 
-import datetime
-def age_calculation(dd,mm,yyyy):
-    user_input = input("Enter the name:")
-    current_date = datetime.datetime.now().date()
-    birth_date = datetime.date(dd,mm,yyyy)
-    net_age = int((current_date - birth_date ).days/365)
-    print(f"{user_input} your age is: {net_age}")
-age_calculation(2001,11,6)
+# import datetime
+# def age_calculation(dd,mm,yyyy):
+#     user_input = input("Enter the name:")
+#     current_date = datetime.datetime.now().date()
+#     birth_date = datetime.date(dd,mm,yyyy)
+#     net_age = int((current_date - birth_date ).days/365)
+#     print(f"{user_input} your age is: {net_age}")
+# age_calculation(2001,11,6)
+
+
+
+
+
+# input_value = int(input("Enter the number = "))
+# input_value_2 = int(input("Enter the number = "))
+
+# symbol = input('''Please seect the operations:
+#     division : //
+#     Multiplication : *
+#     addition : +
+#     subtraction : -
+#     op:''')
+
+# if symbol =="//":
+#     result_1 = input_value//input_value_2
+#     print(f"{input_value} // {input_value_2 } = {result_1}")
+# elif symbol == "*":
+#     result_2 = input_value*input_value_2
+#     print(f"{input_value} * {input_value_2 } = {result_2}")
+# elif symbol == "+":
+#     result_3 = input_value+input_value_2
+#     print(f"{input_value} + {input_value_2 } = {result_3}")
+# elif symbol == "-":
+#     result_4 = input_value-input_value_2
+#     print(f"{input_value} - {input_value_2 } = {result_4}")
+
+# notice = int(input("If want to continue further press 1:"))
+# if notice==1:
+#     print("The number should be with which you want to perform operation with obtained result:")
+#     input_value =  int(input("Enter the number = "))
+#     symbol = input('''Please seect the operations:
+#     division : //
+#     Multiplication : *
+#     addition : +
+#     subtraction : -
+#     op:''')
+# if symbol =="//":
+#     result_1 = input_value//input_value_2
+#     print(f"{input_value} // {result_1} = {input_value//result_1}")
+# elif symbol == "*":
+#     result_1 = input_value*input_value_2
+#     print(f"{input_value} * {result_2 } = {input_value*result_2}")
+# elif symbol == "+":
+#     result_1 = input_value+input_value_2
+#     print(f"{input_value} + {result_3 } = {input_value+result_3}")
+# elif symbol == "-":
+#     result_1 = input_value-input_value_2
+#     print(f"{input_value} - {result_4 } = {input_value-result_4}")
+c=12*3
+print(c)
+print(400000//c)
