@@ -1,14 +1,17 @@
+#Authenticator of Password
 import getpass
-user_input = input("Enter your name:")
-data_base = {"hassan":"8898", "hussain":
-    "434", "chris": "547895"}
-for data_2 in data_base.keys():
-    if user_input == data_2:
-        print("Now! Enter the Password!")
+
+user_input = input("Enter the username:")
+temp_dict = {"Chris":"222", "Steward":"3434"}
+
+for name in temp_dict.keys():
+    if user_input == name:
+        print("Please! enter the password")
         password = getpass.getpass("Enter the password:")
-        while password != data_base.get(data_2):
-            print("Try again")
-            password = getpass.getpass("Enter the password again:")
-            if password == data_base.get(data_2):
+        if password == temp_dict.get(name):
+            print("Welcome!")
+        while password != temp_dict.get(name):
+            password = getpass.getpass("Enter the Password again:")
+            if password == temp_dict.get(name):
                 print("Welcome!")
                 break
